@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+.env
+
+# Модели и результаты не коммитим.
+models/
+results/
+temp_audio.wav
+stenogramma*.docx
+.~lock.*
+
+# Старый локальный скрипт с HF-токеном (legacy).
+download_diarization.py
+
+# Ноутбук содержит HF-токен открытым текстом — не коммитим.
+download_diarization.ipynb
+
+# diarization.py больше не игнорируется: это код без секретов.
