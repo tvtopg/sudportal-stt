@@ -15,7 +15,7 @@ stenogramma*.docx
 download_diarization.py
 
 # Ноутбук содержит HF-токен открытым текстом — не коммитим.
-download_diarization.ipynb
+# download_diarization.ipynb
 
 test45.mp4
 # diarization.py больше не игнорируется: это код без секретов.
